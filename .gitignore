@@ -1,0 +1,5 @@
+*.pyc
+__pycache__/
+model.pth
+training_curves.png
+prediction_samples.png
